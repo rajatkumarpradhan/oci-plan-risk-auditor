@@ -1,0 +1,9 @@
+{
+  "_comment": "SIMULATED plan document, hand-written to demo the auditor. Not output from a real tenancy.",
+  "resource_changes": [
+    {"address": "oci_core_vcn.main", "type": "oci_core_vcn", "change": {"actions": ["no-op"]}},
+    {"address": "oci_core_subnet.app", "type": "oci_core_subnet", "change": {"actions": ["create"]}},
+    {"address": "oci_objectstorage_bucket.data", "type": "oci_objectstorage_bucket", "change": {"actions": ["delete", "create"]}},
+    {"address": "oci_core_volume.data", "type": "oci_core_volume", "change": {"actions": ["delete"]}}
+  ]
+}
