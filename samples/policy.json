@@ -1,0 +1,5 @@
+{
+  "_comment": "SIMULATED policy: the VCN is protected, destroys are not allowed.",
+  "protected": ["oci_core_vcn.main", "oci_core_subnet.*"],
+  "allow_destroy": false
+}
